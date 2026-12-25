@@ -1,0 +1,22 @@
+{
+    "schema": 1,
+    "author": "@lexha29",
+    "title": "Glyph Gallery Library",
+    "description": "",
+    "updatedAtMs": 1798232486004,
+    "items": [
+        {
+            "id": "draft-4e7d97a7",
+            "path": "glyphs/draft-4e7d97a7.json",
+            "title": "Новый дизайн",
+            "deviceVersion": 1,
+            "category": "Арт",
+            "tags": [
+                "иконки",
+                "boykisser",
+                "25x25"
+            ],
+            "updatedAtMs": 1798232486004
+        }
+    ]
+}
